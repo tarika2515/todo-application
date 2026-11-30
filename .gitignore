@@ -1,0 +1,18 @@
+
+# Spring Boot
+todo/target/
+todo/.idea/
+todo/src/main/resources/application.properties
+
+# React
+todo-frontend/node_modules/
+todo-frontend/dist/
+todo-frontend/.env
+todo-frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
